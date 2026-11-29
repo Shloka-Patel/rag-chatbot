@@ -31,15 +31,15 @@ PDF Documents → Text Extraction → Chunking → Embeddings → ChromaDB → S
 
 ### Chatbot Response
 
-![Chatbot Response](screenshots/chatbot_response.png.png)
+![Chatbot Response](chatbot_response.png.png)
 
 ### Source Citations
 
-![Source Citations](screenshots/source_citations.png.png)
+![Source Citations](source_citations.png.png)
 
 ### Unsupported Query Handling
 
-![Unknown Query](screenshots/unknown_query.png.png)
+![Unknown Query](unknown_query.png.png)
 
 ## Evaluation
 
