@@ -219,5 +219,8 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-chroma_db/
+# Local documents
 docs/
+
+# Environment secrets
+.env.*

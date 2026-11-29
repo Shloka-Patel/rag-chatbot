@@ -1,5 +1,5 @@
-google-genai
-chromadb
-pypdf
-streamlit
-numpy
+chromadb==1.5.9
+google-genai==3.6.1
+numpy==2.5.5
+pypdf==7.2.0
+streamlit==1.67.0
